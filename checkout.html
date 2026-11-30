@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Finalizar compra — MS IMPORTS</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#07160f">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/app.css">
+</head>
+<body>
+  <div data-shell="header"></div>
+  <main id="conteudo" class="wrap">
+    <div class="page-head"><h1>Finalizar compra</h1><p>Confira os itens, informe a entrega e escolha como pagar.</p></div>
+
+    <div data-empty hidden class="empty"><h2>Seu carrinho está vazio</h2><p>Adicione uma camisa ou chuteira para finalizar a compra.</p><a class="btn btn--primary" href="/catalogo.html">Ver produtos</a></div>
+
+    <form class="checkout" data-form novalidate>
+      <div>
+        <section class="panel" aria-labelledby="contato-t">
+          <h2 id="contato-t">Contato</h2>
+          <p class="field__hint" data-login-hint style="margin-bottom:1rem">Já tem conta? <a href="/entrar.html?voltar=checkout">Entre</a> para preencher mais rápido e acompanhar seus pedidos.</p>
+          <div class="form-grid">
+            <div class="field col-6"><label for="name">Nome completo</label><input class="input" id="name" name="name" autocomplete="name" required maxlength="120"><span class="field__error" data-err="name"></span></div>
+            <div class="field col-3"><label for="email">E-mail</label><input class="input" id="email" name="email" type="email" autocomplete="email" required maxlength="254" spellcheck="false"><span class="field__error" data-err="email"></span></div>
+            <div class="field col-3"><label for="phone">Celular com DDD</label><input class="input" id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel-national" required maxlength="16" placeholder="(11) 91234-5678"><span class="field__error" data-err="phone"></span></div>
+          </div>
+        </section>
+
+        <section class="panel" aria-labelledby="entrega-t">
+          <h2 id="entrega-t">Entrega</h2>
+          <div class="form-grid">
+            <div class="field col-2 keep"><label for="cep">CEP</label><input class="input" id="cep" name="cep" inputmode="numeric" autocomplete="postal-code" required maxlength="9" placeholder="00000-000"><span class="field__error" data-err="cep"></span></div>
+            <div class="field col-4"><label for="street">Rua</label><input class="input" id="street" name="street" autocomplete="address-line1" required maxlength="160"><span class="field__error" data-err="street"></span></div>
+            <div class="field col-2 keep"><label for="number">Número</label><input class="input" id="number" name="number" required maxlength="10"><span class="field__error" data-err="number"></span></div>
+            <div class="field col-4"><label for="complement">Complemento <span class="field__hint">(opcional)</span></label><input class="input" id="complement" name="complement" autocomplete="address-line2" maxlength="80"></div>
+            <div class="field col-2"><label for="neighborhood">Bairro</label><input class="input" id="neighborhood" name="neighborhood" required maxlength="80"><span class="field__error" data-err="neighborhood"></span></div>
+            <div class="field col-3"><label for="city">Cidade</label><input class="input" id="city" name="city" autocomplete="address-level2" required maxlength="80"><span class="field__error" data-err="city"></span></div>
+            <div class="field col-1" style="grid-column:span 1"><label for="state">UF</label><input class="input" id="state" name="state" autocomplete="address-level1" required maxlength="2" style="text-transform:uppercase"><span class="field__error" data-err="state"></span></div>
+          </div>
+        </section>
+
+        <section class="panel" aria-labelledby="pag-t">
+          <h2 id="pag-t">Pagamento</h2>
+          <fieldset class="pay-options">
+            <legend class="sr-only">Forma de pagamento</legend>
+            <label class="pay-option"><input type="radio" name="method" value="mercadopago" checked>
+              <span><strong>Pix ou cartão pelo Mercado Pago</strong><span>Você vai para a página segura do Mercado Pago. Cartão em até 12x.</span></span></label>
+            <label class="pay-option"><input type="radio" name="method" value="infinitepay">
+              <span><strong>Pix ou cartão pela InfinitePay</strong><span>Checkout da InfinitePay, com Apple Pay e Google Pay. Cartão em até 12x.</span></span></label>
+            <label class="pay-option"><input type="radio" name="method" value="whatsapp">
+              <span><strong>Finalizar pelo WhatsApp</strong><span>Seu pedido fica reservado por 1 hora e combinamos o pagamento na conversa.</span></span></label>
+          </fieldset>
+          <label class="check" style="margin-top:1.25rem;align-items:flex-start">
+            <input type="checkbox" name="terms" required style="margin-top:3px">
+            <span>Li e concordo com a <a href="/politicas.html#trocas" target="_blank">política de trocas</a> e a <a href="/politicas.html#privacidade" target="_blank">política de privacidade</a>.</span>
+          </label>
+          <span class="field__error" data-err="terms"></span>
+          <!-- honeypot anti-bot: humanos não veem nem preenchem -->
+          <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden">
+            <label>Não preencha este campo <input name="website" tabindex="-1" autocomplete="off"></label>
+          </div>
+        </section>
+      </div>
+
+      <aside class="summary">
+        <section class="panel" aria-labelledby="resumo-t">
+          <h2 id="resumo-t">Resumo</h2>
+          <div data-lines></div>
+          <div class="field" style="margin:1.25rem 0">
+            <label for="coupon">Cupom de desconto</label>
+            <div class="coupon-row">
+              <input class="input" id="coupon" name="coupon" maxlength="24" autocomplete="off" spellcheck="false">
+              <button class="btn btn--ghost" type="button" data-apply-coupon>Aplicar</button>
+            </div>
+            <span class="field__error" data-err="coupon" aria-live="polite"></span>
+            <span class="field__hint" data-coupon-ok aria-live="polite"></span>
+          </div>
+          <div class="totals" data-totals></div>
+          <p class="field__error" data-form-error role="alert" style="margin-top:1rem"></p>
+          <button class="btn btn--primary btn--block" type="submit" style="margin-top:1rem" data-submit>Ir para o pagamento</button>
+          <p class="field__hint" style="margin-top:.75rem;text-align:center">Valores finais confirmados no próximo passo.</p>
+        </section>
+      </aside>
+    </form>
+  </main>
+  <div data-shell="footer"></div>
+  <script type="module" src="/assets/js/pages/checkout.js"></script>
+</body>
+</html>

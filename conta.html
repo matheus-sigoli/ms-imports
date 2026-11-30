@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Minha conta — MS IMPORTS</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#07160f">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/app.css">
+</head>
+<body>
+  <div data-shell="header"></div>
+  <main id="conteudo" class="wrap" style="max-width:960px">
+    <div class="page-head" style="display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap">
+      <div><h1>Minha conta</h1><p data-hello></p></div>
+      <div style="display:flex;gap:.5rem"><a class="btn btn--ghost btn--sm" href="/admin.html" data-admin-link hidden>Painel da loja</a><button class="btn btn--ghost btn--sm" type="button" data-logout>Sair</button></div>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Seções da conta">
+      <button role="tab" aria-selected="true" data-tab="pedidos" id="t-pedidos" aria-controls="s-pedidos">Pedidos</button>
+      <button role="tab" aria-selected="false" data-tab="enderecos" id="t-enderecos" aria-controls="s-enderecos" tabindex="-1">Endereços</button>
+      <button role="tab" aria-selected="false" data-tab="dados" id="t-dados" aria-controls="s-dados" tabindex="-1">Meus dados</button>
+    </div>
+    <section id="s-pedidos" role="tabpanel" aria-labelledby="t-pedidos" data-section="pedidos"></section>
+    <section id="s-enderecos" role="tabpanel" aria-labelledby="t-enderecos" data-section="enderecos" hidden></section>
+    <section id="s-dados" role="tabpanel" aria-labelledby="t-dados" data-section="dados" hidden></section>
+  </main>
+  <div data-shell="footer"></div>
+  <script type="module" src="/assets/js/pages/conta.js"></script>
+</body>
+</html>

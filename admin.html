@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Painel da loja — MS IMPORTS</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#07160f">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/app.css">
+  <link rel="stylesheet" href="/assets/css/admin.css">
+</head>
+<body>
+  <div data-shell="header"></div>
+  <main id="conteudo" class="wrap admin">
+    <div class="page-head admin__head"><h1>Painel da loja</h1><p data-who></p></div>
+    <div data-gate></div>
+    <div data-app hidden>
+      <div class="tabs" role="tablist" aria-label="Seções do painel">
+        <button role="tab" aria-selected="true" data-tab="pedidos">Pedidos</button>
+        <button role="tab" aria-selected="false" data-tab="produtos" tabindex="-1">Produtos e estoque</button>
+        <button role="tab" aria-selected="false" data-tab="cupons" tabindex="-1">Cupons</button>
+      </div>
+      <section data-section="pedidos" role="tabpanel"></section>
+      <section data-section="produtos" role="tabpanel" hidden></section>
+      <section data-section="cupons" role="tabpanel" hidden></section>
+    </div>
+  </main>
+
+  <dialog id="dlg" aria-labelledby="dlg-title">
+    <div class="dialog__head"><h2 id="dlg-title"></h2><form method="dialog"><button class="icon-btn" aria-label="Fechar">✕</button></form></div>
+    <div class="dialog__body" data-dlg-body></div>
+  </dialog>
+
+  <div data-shell="footer"></div>
+  <script type="module" src="/assets/js/pages/admin.js"></script>
+</body>
+</html>

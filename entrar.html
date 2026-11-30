@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entrar — MS IMPORTS</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#07160f">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/app.css">
+</head>
+<body>
+  <div data-shell="header"></div>
+  <main id="conteudo" class="auth">
+    <div class="tabs" role="tablist" aria-label="Acesso">
+      <button role="tab" id="tab-entrar" aria-selected="true" aria-controls="p-entrar" data-tab="entrar">Entrar</button>
+      <button role="tab" id="tab-criar" aria-selected="false" aria-controls="p-criar" data-tab="criar" tabindex="-1">Criar conta</button>
+    </div>
+
+    <form class="panel" id="p-entrar" role="tabpanel" aria-labelledby="tab-entrar" data-panel="entrar" novalidate>
+      <h1 class="sr-only">Entrar na sua conta</h1>
+      <div style="display:grid;gap:1rem">
+        <div class="field"><label for="le">E-mail</label><input class="input" id="le" name="email" type="email" autocomplete="username" required maxlength="254" spellcheck="false"></div>
+        <div class="field"><label for="lp">Senha</label><input class="input" id="lp" name="password" type="password" autocomplete="current-password" required maxlength="72"></div>
+        <p class="field__error" data-error role="alert"></p>
+        <button class="btn btn--primary btn--block" type="submit">Entrar</button>
+        <button class="text-link" type="button" data-forgot style="justify-self:start">Esqueci minha senha</button>
+      </div>
+    </form>
+
+    <form class="panel" id="p-criar" role="tabpanel" aria-labelledby="tab-criar" data-panel="criar" hidden novalidate>
+      <div style="display:grid;gap:1rem">
+        <div class="field"><label for="cn">Nome completo</label><input class="input" id="cn" name="name" autocomplete="name" required maxlength="120"></div>
+        <div class="field"><label for="ce">E-mail</label><input class="input" id="ce" name="email" type="email" autocomplete="email" required maxlength="254" spellcheck="false"></div>
+        <div class="field"><label for="cp">Senha</label><input class="input" id="cp" name="password" type="password" autocomplete="new-password" required minlength="8" maxlength="72" aria-describedby="cp-hint"><span class="field__hint" id="cp-hint">Pelo menos 8 caracteres, com letras e números.</span></div>
+        <label class="check" style="align-items:flex-start"><input type="checkbox" name="terms" required style="margin-top:3px"><span>Concordo com a <a href="/politicas.html#privacidade" target="_blank">política de privacidade</a>.</span></label>
+        <p class="field__error" data-error role="alert"></p>
+        <button class="btn btn--primary btn--block" type="submit">Criar conta</button>
+      </div>
+    </form>
+
+    <form class="panel" data-panel="esqueci" hidden novalidate>
+      <h1 style="font-size:var(--step-2);text-transform:uppercase;margin-bottom:1rem">Recuperar senha</h1>
+      <div style="display:grid;gap:1rem">
+        <p class="field__hint">Enviaremos um link para você criar uma senha nova.</p>
+        <div class="field"><label for="fe">E-mail</label><input class="input" id="fe" name="email" type="email" autocomplete="email" required maxlength="254" spellcheck="false"></div>
+        <p class="field__error" data-error role="alert"></p>
+        <button class="btn btn--primary btn--block" type="submit">Enviar link</button>
+        <button class="text-link" type="button" data-back style="justify-self:start">Voltar para entrar</button>
+      </div>
+    </form>
+
+    <form class="panel" data-panel="nova-senha" hidden novalidate>
+      <h1 style="font-size:var(--step-2);text-transform:uppercase;margin-bottom:1rem">Criar nova senha</h1>
+      <div style="display:grid;gap:1rem">
+        <div class="field"><label for="np">Nova senha</label><input class="input" id="np" name="password" type="password" autocomplete="new-password" required minlength="8" maxlength="72"></div>
+        <p class="field__error" data-error role="alert"></p>
+        <button class="btn btn--primary btn--block" type="submit">Salvar nova senha</button>
+      </div>
+    </form>
+  </main>
+  <div data-shell="footer"></div>
+  <script type="module" src="/assets/js/pages/entrar.js"></script>
+</body>
+</html>

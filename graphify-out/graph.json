@@ -1,0 +1,1762 @@
+{
+  "generated": "2026-11-30T02:35:38.006642+00:00",
+  "generator": "scripts/build-graph.py (fallback do graphify)",
+  "nodes": [
+    {
+      "id": "db:products",
+      "kind": "tabela",
+      "label": "tabela products",
+      "source_file": "supabase/migrations/0001_init.sql",
+      "community": 2,
+      "community_name": "Banco de dados (Supabase)"
+    },
+    {
+      "id": "db:coupons",
+      "kind": "tabela",
+      "label": "tabela coupons",
+      "source_file": "supabase/migrations/0001_init.sql",
+      "community": 2,
+      "community_name": "Banco de dados (Supabase)"
+    },
+    {
+      "id": "db:admins",
+      "kind": "tabela",
+      "label": "tabela admins",
+      "source_file": "supabase/migrations/0001_init.sql",
+      "community": 0,
+      "community_name": "Front-end da loja"
+    },
+    {
+      "id": "db:orders",
+      "kind": "tabela",
+      "label": "tabela orders",
+      "source_file": "supabase/migrations/0001_init.sql",
+      "community": 2,
+      "community_name": "Banco de dados (Supabase)"
+    },
+    {
+      "id": "db:profiles",
+      "kind": "tabela",
+      "label": "tabela profiles",
+      "source_file": "supabase/migrations/0001_init.sql",
+      "community": 3,
+      "community_name": "Front-end da loja 2"
+    },
+    {
+      "id": "db:product_variants",
+      "kind": "tabela",
+      "label": "tabela product_variants",
+      "source_file": "supabase/migrations/0001_init.sql",
+      "community": 2,
+      "community_name": "Banco de dados (Supabase)"
+    },
+    {
+      "id": "db:payment_events",
+      "kind": "tabela",
+      "label": "tabela payment_events",
+      "source_file": "supabase/migrations/0001_init.sql",
+      "community": 1,
+      "community_name": "API de checkout e pagamentos"
+    },
+    {
+      "id": "db:addresses",
+      "kind": "tabela",
+      "label": "tabela addresses",
+      "source_file": "supabase/migrations/0001_init.sql",
+      "community": 3,
+      "community_name": "Front-end da loja 2"
+    },
+    {
+      "id": "db:order_items",
+      "kind": "tabela",
+      "label": "tabela order_items",
+      "source_file": "supabase/migrations/0001_init.sql",
+      "community": 2,
+      "community_name": "Banco de dados (Supabase)"
+    },
+    {
+      "id": "db:order_audit",
+      "kind": "tabela",
+      "label": "tabela order_audit",
+      "source_file": "supabase/migrations/0001_init.sql",
+      "community": 2,
+      "community_name": "Banco de dados (Supabase)"
+    },
+    {
+      "id": "db:is_admin()",
+      "kind": "função-sql",
+      "label": "is_admin()",
+      "source_file": "supabase/migrations/0001_init.sql",
+      "community": 0,
+      "community_name": "Front-end da loja"
+    },
+    {
+      "id": "db:coupon_lookup()",
+      "kind": "função-sql",
+      "label": "coupon_lookup()",
+      "source_file": "supabase/migrations/0001_init.sql",
+      "community": 2,
+      "community_name": "Banco de dados (Supabase)"
+    },
+    {
+      "id": "db:on_order_status_change()",
+      "kind": "função-sql",
+      "label": "on_order_status_change()",
+      "source_file": "supabase/migrations/0001_init.sql",
+      "community": 2,
+      "community_name": "Banco de dados (Supabase)"
+    },
+    {
+      "id": "db:release_expired_orders()",
+      "kind": "função-sql",
+      "label": "release_expired_orders()",
+      "source_file": "supabase/migrations/0001_init.sql",
+      "community": 2,
+      "community_name": "Banco de dados (Supabase)"
+    },
+    {
+      "id": "db:handle_new_user()",
+      "kind": "função-sql",
+      "label": "handle_new_user()",
+      "source_file": "supabase/migrations/0001_init.sql",
+      "community": 3,
+      "community_name": "Front-end da loja 2"
+    },
+    {
+      "id": "db:create_order()",
+      "kind": "função-sql",
+      "label": "create_order()",
+      "source_file": "supabase/migrations/0001_init.sql",
+      "community": 2,
+      "community_name": "Banco de dados (Supabase)"
+    },
+    {
+      "id": "db:mark_order_paid()",
+      "kind": "função-sql",
+      "label": "mark_order_paid()",
+      "source_file": "supabase/migrations/0001_init.sql",
+      "community": 2,
+      "community_name": "Banco de dados (Supabase)"
+    },
+    {
+      "id": "db:touch_updated_at()",
+      "kind": "função-sql",
+      "label": "touch_updated_at()",
+      "source_file": "supabase/migrations/0001_init.sql",
+      "community": 2,
+      "community_name": "Banco de dados (Supabase)"
+    },
+    {
+      "id": "admin.html",
+      "kind": "página",
+      "label": "admin.html",
+      "source_file": "admin.html",
+      "community": 0,
+      "community_name": "Front-end da loja"
+    },
+    {
+      "id": "politicas.html",
+      "kind": "página",
+      "label": "politicas.html",
+      "source_file": "politicas.html",
+      "community": 4,
+      "community_name": "Página de políticas"
+    },
+    {
+      "id": "produto.html",
+      "kind": "página",
+      "label": "produto.html",
+      "source_file": "produto.html",
+      "community": 0,
+      "community_name": "Front-end da loja"
+    },
+    {
+      "id": "entrar.html",
+      "kind": "página",
+      "label": "entrar.html",
+      "source_file": "entrar.html",
+      "community": 0,
+      "community_name": "Front-end da loja"
+    },
+    {
+      "id": "404.html",
+      "kind": "página",
+      "label": "404.html",
+      "source_file": "404.html",
+      "community": 5,
+      "community_name": "Página 404"
+    },
+    {
+      "id": "index.html",
+      "kind": "página",
+      "label": "index.html",
+      "source_file": "index.html",
+      "community": 0,
+      "community_name": "Front-end da loja"
+    },
+    {
+      "id": "checkout.html",
+      "kind": "página",
+      "label": "checkout.html",
+      "source_file": "checkout.html",
+      "community": 3,
+      "community_name": "Front-end da loja 2"
+    },
+    {
+      "id": "catalogo.html",
+      "kind": "página",
+      "label": "catalogo.html",
+      "source_file": "catalogo.html",
+      "community": 0,
+      "community_name": "Front-end da loja"
+    },
+    {
+      "id": "guia-de-tamanhos.html",
+      "kind": "página",
+      "label": "guia-de-tamanhos.html",
+      "source_file": "guia-de-tamanhos.html",
+      "community": 0,
+      "community_name": "Front-end da loja"
+    },
+    {
+      "id": "conta.html",
+      "kind": "página",
+      "label": "conta.html",
+      "source_file": "conta.html",
+      "community": 0,
+      "community_name": "Front-end da loja"
+    },
+    {
+      "id": "pedido.html",
+      "kind": "página",
+      "label": "pedido.html",
+      "source_file": "pedido.html",
+      "community": 0,
+      "community_name": "Front-end da loja"
+    },
+    {
+      "id": "api/coupon.js",
+      "kind": "api",
+      "label": "api/coupon.js",
+      "source_file": "api/coupon.js",
+      "community": 1,
+      "community_name": "API de checkout e pagamentos"
+    },
+    {
+      "id": "api/order.js",
+      "kind": "api",
+      "label": "api/order.js",
+      "source_file": "api/order.js",
+      "community": 1,
+      "community_name": "API de checkout e pagamentos"
+    },
+    {
+      "id": "api/checkout.js",
+      "kind": "api",
+      "label": "api/checkout.js",
+      "source_file": "api/checkout.js",
+      "community": 1,
+      "community_name": "API de checkout e pagamentos"
+    },
+    {
+      "id": "scripts/gen-seed.mjs",
+      "kind": "script",
+      "label": "scripts/gen-seed.mjs",
+      "source_file": "scripts/gen-seed.mjs",
+      "community": 3,
+      "community_name": "Front-end da loja 2"
+    },
+    {
+      "id": "tests/api.test.mjs",
+      "kind": "teste",
+      "label": "tests/api.test.mjs",
+      "source_file": "tests/api.test.mjs",
+      "community": 1,
+      "community_name": "API de checkout e pagamentos"
+    },
+    {
+      "id": "api/_lib/db.js",
+      "kind": "api",
+      "label": "api/_lib/db.js",
+      "source_file": "api/_lib/db.js",
+      "community": 1,
+      "community_name": "API de checkout e pagamentos"
+    },
+    {
+      "id": "api/_lib/payments.js",
+      "kind": "api",
+      "label": "api/_lib/payments.js",
+      "source_file": "api/_lib/payments.js",
+      "community": 1,
+      "community_name": "API de checkout e pagamentos"
+    },
+    {
+      "id": "api/_lib/validate.js",
+      "kind": "api",
+      "label": "api/_lib/validate.js",
+      "source_file": "api/_lib/validate.js",
+      "community": 1,
+      "community_name": "API de checkout e pagamentos"
+    },
+    {
+      "id": "api/_lib/token.js",
+      "kind": "api",
+      "label": "api/_lib/token.js",
+      "source_file": "api/_lib/token.js",
+      "community": 1,
+      "community_name": "API de checkout e pagamentos"
+    },
+    {
+      "id": "api/_lib/env.js",
+      "kind": "api",
+      "label": "api/_lib/env.js",
+      "source_file": "api/_lib/env.js",
+      "community": 1,
+      "community_name": "API de checkout e pagamentos"
+    },
+    {
+      "id": "api/_lib/http.js",
+      "kind": "api",
+      "label": "api/_lib/http.js",
+      "source_file": "api/_lib/http.js",
+      "community": 1,
+      "community_name": "API de checkout e pagamentos"
+    },
+    {
+      "id": "api/_lib/quote.js",
+      "kind": "api",
+      "label": "api/_lib/quote.js",
+      "source_file": "api/_lib/quote.js",
+      "community": 1,
+      "community_name": "API de checkout e pagamentos"
+    },
+    {
+      "id": "api/webhooks/mercadopago.js",
+      "kind": "api",
+      "label": "api/webhooks/mercadopago.js",
+      "source_file": "api/webhooks/mercadopago.js",
+      "community": 1,
+      "community_name": "API de checkout e pagamentos"
+    },
+    {
+      "id": "api/webhooks/infinitepay.js",
+      "kind": "api",
+      "label": "api/webhooks/infinitepay.js",
+      "source_file": "api/webhooks/infinitepay.js",
+      "community": 1,
+      "community_name": "API de checkout e pagamentos"
+    },
+    {
+      "id": "assets/js/util.js",
+      "kind": "módulo",
+      "label": "assets/js/util.js",
+      "source_file": "assets/js/util.js",
+      "community": 0,
+      "community_name": "Front-end da loja"
+    },
+    {
+      "id": "assets/js/lottie.js",
+      "kind": "módulo",
+      "label": "assets/js/lottie.js",
+      "source_file": "assets/js/lottie.js",
+      "community": 0,
+      "community_name": "Front-end da loja"
+    },
+    {
+      "id": "assets/js/pricing.js",
+      "kind": "módulo",
+      "label": "assets/js/pricing.js",
+      "source_file": "assets/js/pricing.js",
+      "community": 1,
+      "community_name": "API de checkout e pagamentos"
+    },
+    {
+      "id": "assets/js/ui.js",
+      "kind": "módulo",
+      "label": "assets/js/ui.js",
+      "source_file": "assets/js/ui.js",
+      "community": 0,
+      "community_name": "Front-end da loja"
+    },
+    {
+      "id": "assets/js/art.js",
+      "kind": "módulo",
+      "label": "assets/js/art.js",
+      "source_file": "assets/js/art.js",
+      "community": 0,
+      "community_name": "Front-end da loja"
+    },
+    {
+      "id": "assets/js/sizes.js",
+      "kind": "módulo",
+      "label": "assets/js/sizes.js",
+      "source_file": "assets/js/sizes.js",
+      "community": 0,
+      "community_name": "Front-end da loja"
+    },
+    {
+      "id": "assets/js/cart.js",
+      "kind": "módulo",
+      "label": "assets/js/cart.js",
+      "source_file": "assets/js/cart.js",
+      "community": 0,
+      "community_name": "Front-end da loja"
+    },
+    {
+      "id": "assets/js/demo-data.js",
+      "kind": "módulo",
+      "label": "assets/js/demo-data.js",
+      "source_file": "assets/js/demo-data.js",
+      "community": 3,
+      "community_name": "Front-end da loja 2"
+    },
+    {
+      "id": "assets/js/supa.js",
+      "kind": "módulo",
+      "label": "assets/js/supa.js",
+      "source_file": "assets/js/supa.js",
+      "community": 0,
+      "community_name": "Front-end da loja"
+    },
+    {
+      "id": "assets/js/catalog.js",
+      "kind": "módulo",
+      "label": "assets/js/catalog.js",
+      "source_file": "assets/js/catalog.js",
+      "community": 0,
+      "community_name": "Front-end da loja"
+    },
+    {
+      "id": "assets/js/config.js",
+      "kind": "módulo",
+      "label": "assets/js/config.js",
+      "source_file": "assets/js/config.js",
+      "community": 0,
+      "community_name": "Front-end da loja"
+    },
+    {
+      "id": "assets/js/pages/produto.js",
+      "kind": "módulo",
+      "label": "assets/js/pages/produto.js",
+      "source_file": "assets/js/pages/produto.js",
+      "community": 0,
+      "community_name": "Front-end da loja"
+    },
+    {
+      "id": "assets/js/pages/politicas.js",
+      "kind": "módulo",
+      "label": "assets/js/pages/politicas.js",
+      "source_file": "assets/js/pages/politicas.js",
+      "community": 4,
+      "community_name": "Página de políticas"
+    },
+    {
+      "id": "assets/js/pages/guia.js",
+      "kind": "módulo",
+      "label": "assets/js/pages/guia.js",
+      "source_file": "assets/js/pages/guia.js",
+      "community": 0,
+      "community_name": "Front-end da loja"
+    },
+    {
+      "id": "assets/js/pages/pedido.js",
+      "kind": "módulo",
+      "label": "assets/js/pages/pedido.js",
+      "source_file": "assets/js/pages/pedido.js",
+      "community": 0,
+      "community_name": "Front-end da loja"
+    },
+    {
+      "id": "assets/js/pages/entrar.js",
+      "kind": "módulo",
+      "label": "assets/js/pages/entrar.js",
+      "source_file": "assets/js/pages/entrar.js",
+      "community": 0,
+      "community_name": "Front-end da loja"
+    },
+    {
+      "id": "assets/js/pages/checkout.js",
+      "kind": "módulo",
+      "label": "assets/js/pages/checkout.js",
+      "source_file": "assets/js/pages/checkout.js",
+      "community": 3,
+      "community_name": "Front-end da loja 2"
+    },
+    {
+      "id": "assets/js/pages/home404.js",
+      "kind": "módulo",
+      "label": "assets/js/pages/home404.js",
+      "source_file": "assets/js/pages/home404.js",
+      "community": 5,
+      "community_name": "Página 404"
+    },
+    {
+      "id": "assets/js/pages/conta.js",
+      "kind": "módulo",
+      "label": "assets/js/pages/conta.js",
+      "source_file": "assets/js/pages/conta.js",
+      "community": 0,
+      "community_name": "Front-end da loja"
+    },
+    {
+      "id": "assets/js/pages/admin.js",
+      "kind": "módulo",
+      "label": "assets/js/pages/admin.js",
+      "source_file": "assets/js/pages/admin.js",
+      "community": 0,
+      "community_name": "Front-end da loja"
+    },
+    {
+      "id": "assets/js/pages/catalogo.js",
+      "kind": "módulo",
+      "label": "assets/js/pages/catalogo.js",
+      "source_file": "assets/js/pages/catalogo.js",
+      "community": 0,
+      "community_name": "Front-end da loja"
+    },
+    {
+      "id": "assets/js/pages/home.js",
+      "kind": "módulo",
+      "label": "assets/js/pages/home.js",
+      "source_file": "assets/js/pages/home.js",
+      "community": 0,
+      "community_name": "Front-end da loja"
+    }
+  ],
+  "edges": [
+    {
+      "source": "db:products",
+      "target": "db:create_order()",
+      "relation": "usa",
+      "confidence": "EXTRACTED",
+      "source_location": "0001_init.sql:L295"
+    },
+    {
+      "source": "db:products",
+      "target": "db:touch_updated_at()",
+      "relation": "trigger",
+      "confidence": "EXTRACTED",
+      "source_location": "0001_init.sql"
+    },
+    {
+      "source": "db:products",
+      "target": "assets/js/catalog.js",
+      "relation": "consulta",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/catalog.js:L59"
+    },
+    {
+      "source": "db:products",
+      "target": "assets/js/pages/admin.js",
+      "relation": "consulta",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/admin.js:L216"
+    },
+    {
+      "source": "db:coupons",
+      "target": "db:on_order_status_change()",
+      "relation": "usa",
+      "confidence": "EXTRACTED",
+      "source_location": "0001_init.sql:L251"
+    },
+    {
+      "source": "db:coupons",
+      "target": "db:coupon_lookup()",
+      "relation": "usa",
+      "confidence": "EXTRACTED",
+      "source_location": "0001_init.sql:L279"
+    },
+    {
+      "source": "db:coupons",
+      "target": "db:create_order()",
+      "relation": "usa",
+      "confidence": "EXTRACTED",
+      "source_location": "0001_init.sql:L295"
+    },
+    {
+      "source": "db:coupons",
+      "target": "db:mark_order_paid()",
+      "relation": "usa",
+      "confidence": "EXTRACTED",
+      "source_location": "0001_init.sql:L397"
+    },
+    {
+      "source": "db:coupons",
+      "target": "assets/js/pages/admin.js",
+      "relation": "consulta",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/admin.js:L266"
+    },
+    {
+      "source": "db:admins",
+      "target": "db:is_admin()",
+      "relation": "usa",
+      "confidence": "EXTRACTED",
+      "source_location": "0001_init.sql:L29"
+    },
+    {
+      "source": "db:orders",
+      "target": "db:create_order()",
+      "relation": "usa",
+      "confidence": "EXTRACTED",
+      "source_location": "0001_init.sql:L295"
+    },
+    {
+      "source": "db:orders",
+      "target": "db:mark_order_paid()",
+      "relation": "usa",
+      "confidence": "EXTRACTED",
+      "source_location": "0001_init.sql:L397"
+    },
+    {
+      "source": "db:orders",
+      "target": "db:release_expired_orders()",
+      "relation": "usa",
+      "confidence": "EXTRACTED",
+      "source_location": "0001_init.sql:L434"
+    },
+    {
+      "source": "db:orders",
+      "target": "db:touch_updated_at()",
+      "relation": "trigger",
+      "confidence": "EXTRACTED",
+      "source_location": "0001_init.sql"
+    },
+    {
+      "source": "db:orders",
+      "target": "db:on_order_status_change()",
+      "relation": "trigger",
+      "confidence": "EXTRACTED",
+      "source_location": "0001_init.sql"
+    },
+    {
+      "source": "db:orders",
+      "target": "api/order.js",
+      "relation": "consulta",
+      "confidence": "EXTRACTED",
+      "source_location": "api/order.js:L30"
+    },
+    {
+      "source": "db:orders",
+      "target": "api/checkout.js",
+      "relation": "consulta",
+      "confidence": "EXTRACTED",
+      "source_location": "api/checkout.js:L62"
+    },
+    {
+      "source": "db:orders",
+      "target": "api/webhooks/infinitepay.js",
+      "relation": "consulta",
+      "confidence": "EXTRACTED",
+      "source_location": "api/webhooks/infinitepay.js:L19"
+    },
+    {
+      "source": "db:orders",
+      "target": "assets/js/pages/conta.js",
+      "relation": "consulta",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/conta.js:L26"
+    },
+    {
+      "source": "db:orders",
+      "target": "assets/js/pages/admin.js",
+      "relation": "consulta",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/admin.js:L116"
+    },
+    {
+      "source": "db:profiles",
+      "target": "db:handle_new_user()",
+      "relation": "usa",
+      "confidence": "EXTRACTED",
+      "source_location": "0001_init.sql:L53"
+    },
+    {
+      "source": "db:profiles",
+      "target": "db:touch_updated_at()",
+      "relation": "trigger",
+      "confidence": "EXTRACTED",
+      "source_location": "0001_init.sql"
+    },
+    {
+      "source": "db:profiles",
+      "target": "assets/js/pages/checkout.js",
+      "relation": "consulta",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/checkout.js:L145"
+    },
+    {
+      "source": "db:profiles",
+      "target": "assets/js/pages/conta.js",
+      "relation": "consulta",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/conta.js:L104"
+    },
+    {
+      "source": "db:product_variants",
+      "target": "db:on_order_status_change()",
+      "relation": "usa",
+      "confidence": "EXTRACTED",
+      "source_location": "0001_init.sql:L251"
+    },
+    {
+      "source": "db:product_variants",
+      "target": "db:create_order()",
+      "relation": "usa",
+      "confidence": "EXTRACTED",
+      "source_location": "0001_init.sql:L295"
+    },
+    {
+      "source": "db:product_variants",
+      "target": "db:mark_order_paid()",
+      "relation": "usa",
+      "confidence": "EXTRACTED",
+      "source_location": "0001_init.sql:L397"
+    },
+    {
+      "source": "db:product_variants",
+      "target": "api/_lib/quote.js",
+      "relation": "consulta",
+      "confidence": "EXTRACTED",
+      "source_location": "api/_lib/quote.js:L9"
+    },
+    {
+      "source": "db:product_variants",
+      "target": "assets/js/pages/admin.js",
+      "relation": "consulta",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/admin.js:L218"
+    },
+    {
+      "source": "db:payment_events",
+      "target": "api/order.js",
+      "relation": "consulta",
+      "confidence": "EXTRACTED",
+      "source_location": "api/order.js:L28"
+    },
+    {
+      "source": "db:payment_events",
+      "target": "api/webhooks/mercadopago.js",
+      "relation": "consulta",
+      "confidence": "EXTRACTED",
+      "source_location": "api/webhooks/mercadopago.js:L32"
+    },
+    {
+      "source": "db:payment_events",
+      "target": "api/webhooks/infinitepay.js",
+      "relation": "consulta",
+      "confidence": "EXTRACTED",
+      "source_location": "api/webhooks/infinitepay.js:L25"
+    },
+    {
+      "source": "db:addresses",
+      "target": "assets/js/pages/checkout.js",
+      "relation": "consulta",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/checkout.js:L147"
+    },
+    {
+      "source": "db:addresses",
+      "target": "assets/js/pages/conta.js",
+      "relation": "consulta",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/conta.js:L77"
+    },
+    {
+      "source": "db:order_items",
+      "target": "db:on_order_status_change()",
+      "relation": "usa",
+      "confidence": "EXTRACTED",
+      "source_location": "0001_init.sql:L251"
+    },
+    {
+      "source": "db:order_items",
+      "target": "db:create_order()",
+      "relation": "usa",
+      "confidence": "EXTRACTED",
+      "source_location": "0001_init.sql:L295"
+    },
+    {
+      "source": "db:order_items",
+      "target": "db:mark_order_paid()",
+      "relation": "usa",
+      "confidence": "EXTRACTED",
+      "source_location": "0001_init.sql:L397"
+    },
+    {
+      "source": "db:order_audit",
+      "target": "db:on_order_status_change()",
+      "relation": "usa",
+      "confidence": "EXTRACTED",
+      "source_location": "0001_init.sql:L251"
+    },
+    {
+      "source": "db:order_audit",
+      "target": "db:mark_order_paid()",
+      "relation": "usa",
+      "confidence": "EXTRACTED",
+      "source_location": "0001_init.sql:L397"
+    },
+    {
+      "source": "db:is_admin()",
+      "target": "assets/js/pages/conta.js",
+      "relation": "chama",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/conta.js:L12"
+    },
+    {
+      "source": "db:is_admin()",
+      "target": "assets/js/pages/admin.js",
+      "relation": "chama",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/admin.js:L31"
+    },
+    {
+      "source": "db:coupon_lookup()",
+      "target": "api/_lib/quote.js",
+      "relation": "chama",
+      "confidence": "EXTRACTED",
+      "source_location": "api/_lib/quote.js:L21"
+    },
+    {
+      "source": "db:create_order()",
+      "target": "api/checkout.js",
+      "relation": "chama",
+      "confidence": "EXTRACTED",
+      "source_location": "api/checkout.js:L32"
+    },
+    {
+      "source": "db:mark_order_paid()",
+      "target": "api/order.js",
+      "relation": "chama",
+      "confidence": "EXTRACTED",
+      "source_location": "api/order.js:L29"
+    },
+    {
+      "source": "db:mark_order_paid()",
+      "target": "api/webhooks/mercadopago.js",
+      "relation": "chama",
+      "confidence": "EXTRACTED",
+      "source_location": "api/webhooks/mercadopago.js:L35"
+    },
+    {
+      "source": "db:mark_order_paid()",
+      "target": "api/webhooks/infinitepay.js",
+      "relation": "chama",
+      "confidence": "EXTRACTED",
+      "source_location": "api/webhooks/infinitepay.js:L27"
+    },
+    {
+      "source": "admin.html",
+      "target": "assets/js/pages/admin.js",
+      "relation": "carrega",
+      "confidence": "EXTRACTED",
+      "source_location": "admin.html:L36"
+    },
+    {
+      "source": "politicas.html",
+      "target": "assets/js/pages/politicas.js",
+      "relation": "carrega",
+      "confidence": "EXTRACTED",
+      "source_location": "politicas.html:L32"
+    },
+    {
+      "source": "produto.html",
+      "target": "assets/js/pages/produto.js",
+      "relation": "carrega",
+      "confidence": "EXTRACTED",
+      "source_location": "produto.html:L30"
+    },
+    {
+      "source": "entrar.html",
+      "target": "assets/js/pages/entrar.js",
+      "relation": "carrega",
+      "confidence": "EXTRACTED",
+      "source_location": "entrar.html:L63"
+    },
+    {
+      "source": "404.html",
+      "target": "assets/js/pages/home404.js",
+      "relation": "carrega",
+      "confidence": "EXTRACTED",
+      "source_location": "404.html:L22"
+    },
+    {
+      "source": "index.html",
+      "target": "assets/js/pages/home.js",
+      "relation": "carrega",
+      "confidence": "EXTRACTED",
+      "source_location": "index.html:L120"
+    },
+    {
+      "source": "checkout.html",
+      "target": "assets/js/pages/checkout.js",
+      "relation": "carrega",
+      "confidence": "EXTRACTED",
+      "source_location": "checkout.html:L89"
+    },
+    {
+      "source": "catalogo.html",
+      "target": "assets/js/pages/catalogo.js",
+      "relation": "carrega",
+      "confidence": "EXTRACTED",
+      "source_location": "catalogo.html:L55"
+    },
+    {
+      "source": "guia-de-tamanhos.html",
+      "target": "assets/js/pages/guia.js",
+      "relation": "carrega",
+      "confidence": "EXTRACTED",
+      "source_location": "guia-de-tamanhos.html:L29"
+    },
+    {
+      "source": "conta.html",
+      "target": "assets/js/pages/conta.js",
+      "relation": "carrega",
+      "confidence": "EXTRACTED",
+      "source_location": "conta.html:L29"
+    },
+    {
+      "source": "pedido.html",
+      "target": "assets/js/pages/pedido.js",
+      "relation": "carrega",
+      "confidence": "EXTRACTED",
+      "source_location": "pedido.html:L19"
+    },
+    {
+      "source": "api/coupon.js",
+      "target": "api/_lib/http.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/coupon.js:L2"
+    },
+    {
+      "source": "api/coupon.js",
+      "target": "api/_lib/env.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/coupon.js:L3"
+    },
+    {
+      "source": "api/coupon.js",
+      "target": "api/_lib/validate.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/coupon.js:L4"
+    },
+    {
+      "source": "api/coupon.js",
+      "target": "api/_lib/quote.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/coupon.js:L5"
+    },
+    {
+      "source": "api/coupon.js",
+      "target": "assets/js/pages/checkout.js",
+      "relation": "chama-http",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/checkout.js:L67"
+    },
+    {
+      "source": "api/order.js",
+      "target": "api/_lib/http.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/order.js:L3"
+    },
+    {
+      "source": "api/order.js",
+      "target": "api/_lib/env.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/order.js:L4"
+    },
+    {
+      "source": "api/order.js",
+      "target": "api/_lib/db.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/order.js:L5"
+    },
+    {
+      "source": "api/order.js",
+      "target": "api/_lib/validate.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/order.js:L6"
+    },
+    {
+      "source": "api/order.js",
+      "target": "api/_lib/token.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/order.js:L7"
+    },
+    {
+      "source": "api/order.js",
+      "target": "api/_lib/payments.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/order.js:L8"
+    },
+    {
+      "source": "api/order.js",
+      "target": "tests/api.test.mjs",
+      "relation": "chama-http",
+      "confidence": "EXTRACTED",
+      "source_location": "tests/api.test.mjs:L166"
+    },
+    {
+      "source": "api/order.js",
+      "target": "assets/js/pages/pedido.js",
+      "relation": "chama-http",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/pedido.js:L69"
+    },
+    {
+      "source": "api/checkout.js",
+      "target": "api/_lib/http.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/checkout.js:L2"
+    },
+    {
+      "source": "api/checkout.js",
+      "target": "api/_lib/env.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/checkout.js:L3"
+    },
+    {
+      "source": "api/checkout.js",
+      "target": "api/_lib/db.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/checkout.js:L4"
+    },
+    {
+      "source": "api/checkout.js",
+      "target": "api/_lib/validate.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/checkout.js:L5"
+    },
+    {
+      "source": "api/checkout.js",
+      "target": "api/_lib/quote.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/checkout.js:L6"
+    },
+    {
+      "source": "api/checkout.js",
+      "target": "api/_lib/token.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/checkout.js:L7"
+    },
+    {
+      "source": "api/checkout.js",
+      "target": "api/_lib/payments.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/checkout.js:L8"
+    },
+    {
+      "source": "api/checkout.js",
+      "target": "tests/api.test.mjs",
+      "relation": "chama-http",
+      "confidence": "EXTRACTED",
+      "source_location": "tests/api.test.mjs:L14"
+    },
+    {
+      "source": "api/checkout.js",
+      "target": "assets/js/pages/checkout.js",
+      "relation": "chama-http",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/checkout.js:L110"
+    },
+    {
+      "source": "scripts/gen-seed.mjs",
+      "target": "assets/js/demo-data.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "scripts/gen-seed.mjs:L3"
+    },
+    {
+      "source": "tests/api.test.mjs",
+      "target": "assets/js/pricing.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "tests/api.test.mjs:L11"
+    },
+    {
+      "source": "tests/api.test.mjs",
+      "target": "api/_lib/validate.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "tests/api.test.mjs:L12"
+    },
+    {
+      "source": "tests/api.test.mjs",
+      "target": "api/_lib/payments.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "tests/api.test.mjs:L13"
+    },
+    {
+      "source": "tests/api.test.mjs",
+      "target": "api/webhooks/mercadopago.js",
+      "relation": "chama-http",
+      "confidence": "EXTRACTED",
+      "source_location": "tests/api.test.mjs:L148"
+    },
+    {
+      "source": "tests/api.test.mjs",
+      "target": "api/webhooks/infinitepay.js",
+      "relation": "chama-http",
+      "confidence": "EXTRACTED",
+      "source_location": "tests/api.test.mjs:L16"
+    },
+    {
+      "source": "tests/api.test.mjs",
+      "target": "api/_lib/token.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "tests/api.test.mjs:L18"
+    },
+    {
+      "source": "api/_lib/db.js",
+      "target": "api/_lib/env.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/_lib/db.js:L2"
+    },
+    {
+      "source": "api/_lib/db.js",
+      "target": "api/_lib/http.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/_lib/db.js:L3"
+    },
+    {
+      "source": "api/_lib/db.js",
+      "target": "api/_lib/quote.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/_lib/quote.js:L2"
+    },
+    {
+      "source": "api/_lib/db.js",
+      "target": "api/webhooks/mercadopago.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/webhooks/mercadopago.js:L6"
+    },
+    {
+      "source": "api/_lib/db.js",
+      "target": "api/webhooks/infinitepay.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/webhooks/infinitepay.js:L5"
+    },
+    {
+      "source": "api/_lib/payments.js",
+      "target": "api/_lib/env.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/_lib/payments.js:L3"
+    },
+    {
+      "source": "api/_lib/payments.js",
+      "target": "api/_lib/http.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/_lib/payments.js:L4"
+    },
+    {
+      "source": "api/_lib/payments.js",
+      "target": "api/webhooks/mercadopago.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/webhooks/mercadopago.js:L8"
+    },
+    {
+      "source": "api/_lib/payments.js",
+      "target": "api/webhooks/infinitepay.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/webhooks/infinitepay.js:L7"
+    },
+    {
+      "source": "api/_lib/validate.js",
+      "target": "api/_lib/http.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/_lib/validate.js:L2"
+    },
+    {
+      "source": "api/_lib/validate.js",
+      "target": "api/webhooks/mercadopago.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/webhooks/mercadopago.js:L7"
+    },
+    {
+      "source": "api/_lib/validate.js",
+      "target": "api/webhooks/infinitepay.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/webhooks/infinitepay.js:L6"
+    },
+    {
+      "source": "api/_lib/env.js",
+      "target": "api/_lib/http.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/_lib/http.js:L2"
+    },
+    {
+      "source": "api/_lib/env.js",
+      "target": "api/_lib/quote.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/_lib/quote.js:L3"
+    },
+    {
+      "source": "api/_lib/env.js",
+      "target": "api/webhooks/mercadopago.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/webhooks/mercadopago.js:L5"
+    },
+    {
+      "source": "api/_lib/env.js",
+      "target": "api/webhooks/infinitepay.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/webhooks/infinitepay.js:L4"
+    },
+    {
+      "source": "api/_lib/http.js",
+      "target": "api/_lib/quote.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/_lib/quote.js:L4"
+    },
+    {
+      "source": "api/_lib/http.js",
+      "target": "api/webhooks/mercadopago.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/webhooks/mercadopago.js:L4"
+    },
+    {
+      "source": "api/_lib/http.js",
+      "target": "api/webhooks/infinitepay.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/webhooks/infinitepay.js:L3"
+    },
+    {
+      "source": "api/_lib/quote.js",
+      "target": "assets/js/pricing.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "api/_lib/quote.js:L5"
+    },
+    {
+      "source": "assets/js/util.js",
+      "target": "assets/js/ui.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/ui.js:L3"
+    },
+    {
+      "source": "assets/js/util.js",
+      "target": "assets/js/art.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/art.js:L3"
+    },
+    {
+      "source": "assets/js/util.js",
+      "target": "assets/js/sizes.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/sizes.js:L2"
+    },
+    {
+      "source": "assets/js/util.js",
+      "target": "assets/js/pages/produto.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/produto.js:L6"
+    },
+    {
+      "source": "assets/js/util.js",
+      "target": "assets/js/pages/guia.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/guia.js:L3"
+    },
+    {
+      "source": "assets/js/util.js",
+      "target": "assets/js/pages/pedido.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/pedido.js:L5"
+    },
+    {
+      "source": "assets/js/util.js",
+      "target": "assets/js/pages/entrar.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/entrar.js:L3"
+    },
+    {
+      "source": "assets/js/util.js",
+      "target": "assets/js/pages/checkout.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/checkout.js:L7"
+    },
+    {
+      "source": "assets/js/util.js",
+      "target": "assets/js/pages/conta.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/conta.js:L4"
+    },
+    {
+      "source": "assets/js/util.js",
+      "target": "assets/js/pages/admin.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/admin.js:L9"
+    },
+    {
+      "source": "assets/js/util.js",
+      "target": "assets/js/pages/catalogo.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/catalogo.js:L3"
+    },
+    {
+      "source": "assets/js/util.js",
+      "target": "assets/js/pages/home.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/home.js:L3"
+    },
+    {
+      "source": "assets/js/lottie.js",
+      "target": "assets/js/ui.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/ui.js:L8"
+    },
+    {
+      "source": "assets/js/lottie.js",
+      "target": "assets/js/pages/pedido.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/pedido.js:L4"
+    },
+    {
+      "source": "assets/js/pricing.js",
+      "target": "assets/js/pages/checkout.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/checkout.js:L5"
+    },
+    {
+      "source": "assets/js/ui.js",
+      "target": "assets/js/config.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/ui.js:L2"
+    },
+    {
+      "source": "assets/js/ui.js",
+      "target": "assets/js/cart.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/ui.js:L4"
+    },
+    {
+      "source": "assets/js/ui.js",
+      "target": "assets/js/supa.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/ui.js:L5"
+    },
+    {
+      "source": "assets/js/ui.js",
+      "target": "assets/js/art.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/ui.js:L6"
+    },
+    {
+      "source": "assets/js/ui.js",
+      "target": "assets/js/catalog.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/ui.js:L7"
+    },
+    {
+      "source": "assets/js/ui.js",
+      "target": "assets/js/pages/produto.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/produto.js:L1"
+    },
+    {
+      "source": "assets/js/ui.js",
+      "target": "assets/js/pages/politicas.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/politicas.js:L1"
+    },
+    {
+      "source": "assets/js/ui.js",
+      "target": "assets/js/pages/guia.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/guia.js:L1"
+    },
+    {
+      "source": "assets/js/ui.js",
+      "target": "assets/js/pages/pedido.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/pedido.js:L1"
+    },
+    {
+      "source": "assets/js/ui.js",
+      "target": "assets/js/pages/entrar.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/entrar.js:L1"
+    },
+    {
+      "source": "assets/js/ui.js",
+      "target": "assets/js/pages/checkout.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/checkout.js:L1"
+    },
+    {
+      "source": "assets/js/ui.js",
+      "target": "assets/js/pages/home404.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/home404.js:L1"
+    },
+    {
+      "source": "assets/js/ui.js",
+      "target": "assets/js/pages/conta.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/conta.js:L1"
+    },
+    {
+      "source": "assets/js/ui.js",
+      "target": "assets/js/pages/admin.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/admin.js:L3"
+    },
+    {
+      "source": "assets/js/ui.js",
+      "target": "assets/js/pages/catalogo.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/catalogo.js:L1"
+    },
+    {
+      "source": "assets/js/ui.js",
+      "target": "assets/js/pages/home.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/home.js:L1"
+    },
+    {
+      "source": "assets/js/art.js",
+      "target": "assets/js/pages/produto.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/produto.js:L3"
+    },
+    {
+      "source": "assets/js/art.js",
+      "target": "assets/js/pages/admin.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/admin.js:L8"
+    },
+    {
+      "source": "assets/js/sizes.js",
+      "target": "assets/js/pages/produto.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/produto.js:L7"
+    },
+    {
+      "source": "assets/js/sizes.js",
+      "target": "assets/js/pages/guia.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/guia.js:L4"
+    },
+    {
+      "source": "assets/js/cart.js",
+      "target": "assets/js/config.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/cart.js:L3"
+    },
+    {
+      "source": "assets/js/cart.js",
+      "target": "assets/js/pages/produto.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/produto.js:L4"
+    },
+    {
+      "source": "assets/js/cart.js",
+      "target": "assets/js/pages/checkout.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/checkout.js:L2"
+    },
+    {
+      "source": "assets/js/demo-data.js",
+      "target": "assets/js/catalog.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/catalog.js:L4"
+    },
+    {
+      "source": "assets/js/demo-data.js",
+      "target": "assets/js/pages/checkout.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/checkout.js:L6"
+    },
+    {
+      "source": "assets/js/demo-data.js",
+      "target": "assets/js/pages/admin.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/admin.js:L6"
+    },
+    {
+      "source": "assets/js/supa.js",
+      "target": "assets/js/config.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/supa.js:L3"
+    },
+    {
+      "source": "assets/js/supa.js",
+      "target": "assets/js/catalog.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/catalog.js:L3"
+    },
+    {
+      "source": "assets/js/supa.js",
+      "target": "assets/js/pages/pedido.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/pedido.js:L2"
+    },
+    {
+      "source": "assets/js/supa.js",
+      "target": "assets/js/pages/entrar.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/entrar.js:L2"
+    },
+    {
+      "source": "assets/js/supa.js",
+      "target": "assets/js/pages/checkout.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/checkout.js:L4"
+    },
+    {
+      "source": "assets/js/supa.js",
+      "target": "assets/js/pages/conta.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/conta.js:L2"
+    },
+    {
+      "source": "assets/js/supa.js",
+      "target": "assets/js/pages/admin.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/admin.js:L4"
+    },
+    {
+      "source": "assets/js/catalog.js",
+      "target": "assets/js/config.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/catalog.js:L2"
+    },
+    {
+      "source": "assets/js/catalog.js",
+      "target": "assets/js/pages/produto.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/produto.js:L2"
+    },
+    {
+      "source": "assets/js/catalog.js",
+      "target": "assets/js/pages/admin.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/admin.js:L7"
+    },
+    {
+      "source": "assets/js/catalog.js",
+      "target": "assets/js/pages/catalogo.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/catalogo.js:L2"
+    },
+    {
+      "source": "assets/js/catalog.js",
+      "target": "assets/js/pages/home.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/home.js:L2"
+    },
+    {
+      "source": "assets/js/config.js",
+      "target": "assets/js/pages/produto.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/produto.js:L5"
+    },
+    {
+      "source": "assets/js/config.js",
+      "target": "assets/js/pages/guia.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/guia.js:L2"
+    },
+    {
+      "source": "assets/js/config.js",
+      "target": "assets/js/pages/pedido.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/pedido.js:L3"
+    },
+    {
+      "source": "assets/js/config.js",
+      "target": "assets/js/pages/checkout.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/checkout.js:L3"
+    },
+    {
+      "source": "assets/js/config.js",
+      "target": "assets/js/pages/conta.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/conta.js:L3"
+    },
+    {
+      "source": "assets/js/config.js",
+      "target": "assets/js/pages/admin.js",
+      "relation": "importa",
+      "confidence": "EXTRACTED",
+      "source_location": "assets/js/pages/admin.js:L5"
+    }
+  ],
+  "communities": {
+    "Front-end da loja": [
+      "admin.html",
+      "assets/js/art.js",
+      "assets/js/cart.js",
+      "assets/js/catalog.js",
+      "assets/js/config.js",
+      "assets/js/lottie.js",
+      "assets/js/pages/admin.js",
+      "assets/js/pages/catalogo.js",
+      "assets/js/pages/conta.js",
+      "assets/js/pages/entrar.js",
+      "assets/js/pages/guia.js",
+      "assets/js/pages/home.js",
+      "assets/js/pages/pedido.js",
+      "assets/js/pages/produto.js",
+      "assets/js/sizes.js",
+      "assets/js/supa.js",
+      "assets/js/ui.js",
+      "assets/js/util.js",
+      "catalogo.html",
+      "conta.html",
+      "db:admins",
+      "db:is_admin()",
+      "entrar.html",
+      "guia-de-tamanhos.html",
+      "index.html",
+      "pedido.html",
+      "produto.html"
+    ],
+    "API de checkout e pagamentos": [
+      "api/_lib/db.js",
+      "api/_lib/env.js",
+      "api/_lib/http.js",
+      "api/_lib/payments.js",
+      "api/_lib/quote.js",
+      "api/_lib/token.js",
+      "api/_lib/validate.js",
+      "api/checkout.js",
+      "api/coupon.js",
+      "api/order.js",
+      "api/webhooks/infinitepay.js",
+      "api/webhooks/mercadopago.js",
+      "assets/js/pricing.js",
+      "db:payment_events",
+      "tests/api.test.mjs"
+    ],
+    "Banco de dados (Supabase)": [
+      "db:coupon_lookup()",
+      "db:coupons",
+      "db:create_order()",
+      "db:mark_order_paid()",
+      "db:on_order_status_change()",
+      "db:order_audit",
+      "db:order_items",
+      "db:orders",
+      "db:product_variants",
+      "db:products",
+      "db:release_expired_orders()",
+      "db:touch_updated_at()"
+    ],
+    "Front-end da loja 2": [
+      "assets/js/demo-data.js",
+      "assets/js/pages/checkout.js",
+      "checkout.html",
+      "db:addresses",
+      "db:handle_new_user()",
+      "db:profiles",
+      "scripts/gen-seed.mjs"
+    ],
+    "Página de políticas": [
+      "assets/js/pages/politicas.js",
+      "politicas.html"
+    ],
+    "Página 404": [
+      "404.html",
+      "assets/js/pages/home404.js"
+    ]
+  }
+}

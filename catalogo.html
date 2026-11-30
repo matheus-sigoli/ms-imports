@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Produtos — MS IMPORTS</title>
+  <meta name="description" content="Camisas de seleções, clubes e retrô e chuteiras de campo, society e futsal.">
+  <meta name="theme-color" content="#07160f">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/app.css">
+</head>
+<body>
+  <div data-shell="header"></div>
+  <main id="conteudo" class="wrap">
+    <div class="catalog__head">
+      <h1 data-title>Produtos</h1>
+      <p data-subtitle>Camisas e chuteiras importadas, conferidas antes do envio.</p>
+    </div>
+
+    <div class="catalog">
+      <aside>
+        <button class="btn btn--ghost filters-toggle btn--block" type="button" aria-expanded="false" aria-controls="filtros" style="margin-bottom:1rem">Filtrar</button>
+        <form class="filters" id="filtros" aria-label="Filtros">
+          <fieldset>
+            <legend>Tipo</legend>
+            <label class="check"><input type="radio" name="tipo" value=""> Todos</label>
+            <label class="check"><input type="radio" name="tipo" value="camisa"> Camisas</label>
+            <label class="check"><input type="radio" name="tipo" value="chuteira"> Chuteiras</label>
+          </fieldset>
+          <fieldset data-lines><legend>Linha</legend></fieldset>
+          <fieldset data-sizes><legend>Tamanho disponível</legend></fieldset>
+          <button class="btn btn--ghost btn--sm" type="reset">Limpar filtros</button>
+        </form>
+      </aside>
+
+      <section aria-labelledby="resultados">
+        <h2 id="resultados" class="sr-only">Resultados</h2>
+        <div class="toolbar">
+          <span class="result-count" data-count aria-live="polite"></span>
+          <label class="field" style="grid-auto-flow:column;align-items:center;gap:.75rem">
+            <span class="label">Ordenar</span>
+            <select class="select" name="ordem" form="filtros">
+              <option value="">Relevância</option>
+              <option value="novidades">Novidades</option>
+              <option value="preco-asc">Menor preço</option>
+              <option value="preco-desc">Maior preço</option>
+            </select>
+          </label>
+        </div>
+        <div class="grid" data-grid></div>
+      </section>
+    </div>
+  </main>
+  <div data-shell="footer"></div>
+  <script type="module" src="/assets/js/pages/catalogo.js"></script>
+</body>
+</html>

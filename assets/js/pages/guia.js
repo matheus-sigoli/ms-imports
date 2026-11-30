@@ -1,0 +1,11 @@
+import { initShell } from "../ui.js";
+import { CONFIG } from "../config.js";
+import { mount, $ } from "../util.js";
+import { shirtTable, bootTable, howToMeasure } from "../sizes.js";
+initShell({ active: "guia" });
+mount("[data-shirt-how]", howToMeasure("camisa"));
+mount("[data-shirt]", shirtTable());
+mount("[data-boot-how]", howToMeasure("chuteira"));
+mount("[data-boot]", bootTable());
+$("[data-whats]").href = `https://wa.me/${CONFIG.WHATSAPP_NUMBER}?text=${encodeURIComponent("Olá! Quero ajuda para escolher o tamanho.")}`;
+$("[data-whats]").target = "_blank"; $("[data-whats]").rel = "noopener noreferrer";

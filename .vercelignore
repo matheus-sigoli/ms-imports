@@ -1,0 +1,10 @@
+# não publicar arquivos internos como estáticos
+supabase/
+docs/
+scripts/
+tests/
+graphify-out/
+CONTEXT.md
+*.md
+.env*
+!README.md

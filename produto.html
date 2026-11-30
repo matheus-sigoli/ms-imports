@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Produto — MS IMPORTS</title>
+  <meta name="theme-color" content="#07160f">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/app.css">
+</head>
+<body>
+  <div data-shell="header"></div>
+  <main id="conteudo" class="wrap">
+    <div data-pdp></div>
+    <section class="section" aria-labelledby="rel-titulo" data-related hidden>
+      <div class="section__head"><h2 id="rel-titulo">Combina com</h2></div>
+      <div class="grid" data-related-grid></div>
+    </section>
+  </main>
+
+  <dialog id="guia" aria-labelledby="guia-titulo">
+    <div class="dialog__head">
+      <h2 id="guia-titulo">Guia de tamanhos</h2>
+      <form method="dialog"><button class="icon-btn" aria-label="Fechar guia">✕</button></form>
+    </div>
+    <div class="dialog__body" data-guide></div>
+  </dialog>
+
+  <div data-shell="footer"></div>
+  <script type="module" src="/assets/js/pages/produto.js"></script>
+</body>
+</html>
